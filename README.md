@@ -17,7 +17,7 @@ A lightweight, ultra-smooth auto-scrolling browser extension built with Manifest
 
 1. Clone or download this repository to your computer:
    ```bash
-   git clone https://github.com/
+   git clone https://github.com/TechieEngineer/velvet-scroll.git
    ```
 2. Open Chrome, Brave, or Edge and navigate to `chrome://extensions/`.
 3. Enable **Developer mode** using the toggle in the top-right corner.
